@@ -15,20 +15,28 @@
   // 移动端菜单
   var toggle = document.getElementById("navToggle");
   var links = document.getElementById("navLinks");
+  var backdrop = document.getElementById("navBackdrop");
+  function closeMenu() {
+    if (links) links.classList.remove("open");
+    if (toggle) {
+      toggle.classList.remove("active");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "打开菜单");
+    }
+    if (backdrop) backdrop.classList.remove("active");
+  }
   if (toggle && links) {
     toggle.addEventListener("click", function () {
       var open = links.classList.toggle("open");
       toggle.classList.toggle("active", open);
       toggle.setAttribute("aria-expanded", open ? "true" : "false");
       toggle.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
+      if (backdrop) backdrop.classList.toggle("active", open);
     });
     links.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        links.classList.remove("open");
-        toggle.classList.remove("active");
-        toggle.setAttribute("aria-expanded", "false");
-      }
+      if (e.target.tagName === "A") closeMenu();
     });
+    if (backdrop) backdrop.addEventListener("click", closeMenu);
   }
 
   // 进入视口动画
