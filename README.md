@@ -1,6 +1,8 @@
 # 赣州知渡智服 · 官网
 
-扎根赣南的产业数智化服务商，聚焦 **自动化 · 数字化 · 智能化 · 工业AI**。
+扎根赣南的产业数智化本地交付伙伴，聚焦 **工业AI与工艺优化 · 自动化与边缘数据 · 数字化系统 · 机器视觉与智能质检**。
+
+🌐 线上地址：**https://jiayou2027.github.io/zhidu/**
 
 > 公司（工作室）正在筹备注册，本页面为介绍用静态站点，最终信息以工商注册为准。
 
@@ -18,31 +20,16 @@
 
 纯静态站点，无构建依赖，双击 `index.html` 即可本地预览。
 
-## 部署到 GitHub Pages
+## 更新与部署
 
-### 方式一：通过 GitHub 网页上传（最简单）
-
-1. 登录 GitHub，点击右上角 **+** → **New repository**。
-2. Repository name 填例如 `ganzhou-zhidu-website`，选择 **Public**，点 **Create repository**。
-3. 进入仓库，点 **uploading an existing file**，把本项目里的 `index.html`、`favicon.svg`、`css/`、`js/` 全部拖进去，点 **Commit changes**。
-4. 打开 **Settings → Pages**，在 *Build and deployment* 下：
-   - Source 选 **Deploy from a branch**；
-   - Branch 选 **main**，文件夹选 **/ (root)**，点 **Save**。
-5. 约 1 分钟后访问 `https://<你的用户名>.github.io/ganzhou-zhidu-website/` 即可看到网站。
-
-### 方式二：用命令行推送
-
-```bash
-# 在项目目录下
-git init
-git add .
-git commit -m "init: 赣州知渡智服官网"
-git branch -M main
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
+```powershell
+# 在项目目录下修改文件后
+git add -A
+git commit -m "update: 说明"
+git push
 ```
 
-然后在 GitHub 仓库的 **Settings → Pages** 中启用 Pages（分支 `main`、根目录 `/`）。
+GitHub Pages 已开启（分支 `main`、根目录 `/`），推送后约 1 分钟内自动更新。
 
 ## 上线前需要做的事
 
