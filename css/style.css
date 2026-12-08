@@ -408,3 +408,4 @@ h2 { font-size: clamp(28px, 4vw, 40px); color: var(--ink); margin-bottom: 8px; }
 .wide-img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); margin-top: 30px; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .section-dark .wide-img { border-color: rgba(255,255,255,.14); box-shadow: none; opacity: .92; }
 @media (max-width: 640px) { .service-img { height: 120px; } }
+.service-card-wide .service-img { height: 230px; }
